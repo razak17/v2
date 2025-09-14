@@ -58,6 +58,14 @@ export const siteConfig = {
   ],
   projects: [
     {
+      name: "Evershop",
+      description:
+        "A ecommerce shop for electronics built with Next.js, Shadcn, and Neon.",
+      repo: "https://github.com/razak17/next-ecommerce-app",
+      link: "https://ecommerce.razakmo.tech",
+      techStack: ["NextJS", "Shadcn", "Neon"],
+    },
+    {
       name: "G-Client",
       description:
         "A comprehensive learning management system (LMS) built as part of Azubi Africa's TMP program (Cohort 2).",
@@ -69,7 +77,7 @@ export const siteConfig = {
       name: "Docs",
       description: "A Google Docs clone built with Next.js 15 and React 19.",
       repo: "https://github.com/razak17/fullstack-docs-clone",
-      link: "https://fullstack-docs-clone.vercel.app/",
+      link: "https://fullstack-docs-clone.vercel.app",
       techStack: ["NextJS", "Tailwind", "Convex"],
     },
     {
