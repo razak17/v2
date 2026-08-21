@@ -1,4 +1,4 @@
-# razakmo.tech
+# v2.razakmo.tech
 
 ## Tech Stack
 
